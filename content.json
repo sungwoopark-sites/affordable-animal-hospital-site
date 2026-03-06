@@ -1,0 +1,23 @@
+{
+  "business_name": "Affordable Animal Hospital Orange",
+  "tagline": "Kind and Quality Care at a Fair Price",
+  "mission": "Promoting the Welfare of Our Furry Friends with Timely & Compassionate Care",
+  "management_note": "Under New Management — Independently Owned Small Business",
+  "phone": "(714) 637-3660",
+  "email": null,
+  "address": "1826 N Tustin St, Orange, CA 92865",
+  "hours": {
+    "Monday": "8:30 AM – 5:00 PM",
+    "Tuesday": "8:30 AM – 5:00 PM",
+    "Wednesday": "Closed",
+    "Thursday": "8:30 AM – 5:00 PM",
+    "Friday": "8:30 AM – 5:00 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "services": ["Orthopedic Surgery", "Vaccinations", "Spay & Neuter", "Dental Care", "X-Rays", "Exams & Consultations", "Microchipping", "Puppy & Kitten Care", "Surgical Care", "Emergency Vet Services", "Pet Consultations", "Preventive Care & Parasite Prevention"],
+  "online_resources": ["Online Pharmacy (affordableahorange.koala.health)", "PetDesk App available", "Payment plans available"],
+  "testimonials": [],
+  "images_downloaded": ["assets/images/logo.png", "assets/images/logo.webp", "assets/images/hero.webp", "assets/images/clinic.webp", "assets/images/interior.webp", "assets/images/dog.webp", "assets/images/xray.webp"],
+  "scraping_notes": "No email on site. No testimonials on site (zero reviews on page per lead notes). Under new independent ownership - ideal for fresh website. Payment plans available. PetDesk app integration mentioned."
+}
